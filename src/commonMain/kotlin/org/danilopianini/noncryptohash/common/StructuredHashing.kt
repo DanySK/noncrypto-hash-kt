@@ -169,13 +169,19 @@ private fun Digest.updateFinal(value: Any): Boolean {
         // Other Kotlin built-in types
         is Uuid -> {
             update(ValueTag.UUID)
+            // Side effect
             value.toLongs { mostSignificantBits, leastSignificantBits ->
                 update(mostSignificantBits).update(leastSignificantBits)
+                Unit
             }
         }
         is Duration -> {
             update(ValueTag.DURATION)
-            value.toComponents { seconds: Long, nanoseconds: Int -> update(seconds).update(nanoseconds) }
+            // Side effect
+            value.toComponents { seconds: Long, nanoseconds: Int ->
+                update(seconds).update(nanoseconds)
+                Unit
+            }
         }
         is Instant -> update(ValueTag.INSTANT).update(value.epochSeconds).update(value.nanosecondsOfSecond)
         else -> return false
