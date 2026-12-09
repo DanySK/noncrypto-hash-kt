@@ -1,3 +1,21 @@
+## [1.3.0](https://github.com/DanySK/noncrypto-hash-kt/compare/1.2.1...1.3.0) (2026-12-09)
+
+### Dependency updates
+
+* **api-deps:** upgrade Kotlin to 2.5.0 ([#5](https://github.com/DanySK/noncrypto-hash-kt/issues/5)) ([d076e91](https://github.com/DanySK/noncrypto-hash-kt/commit/d076e91c0825e006b2fcbc8d306e417a1f74625d))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.161 ([#2](https://github.com/DanySK/noncrypto-hash-kt/issues/2)) ([eb7d088](https://github.com/DanySK/noncrypto-hash-kt/commit/eb7d088d7b5dddcac4798f51de590ca49e6a450b))
+* **deps:** update gradle to v9.9.3 ([#3](https://github.com/DanySK/noncrypto-hash-kt/issues/3)) ([fed5236](https://github.com/DanySK/noncrypto-hash-kt/commit/fed52362ed97e9ae07ef1aa84d3c02bf13450786))
+* **deps:** update node.js to v26.14.0 ([#7](https://github.com/DanySK/noncrypto-hash-kt/issues/7)) ([d4f731e](https://github.com/DanySK/noncrypto-hash-kt/commit/d4f731e8754600de2922de64de180c05ff2ba230))
+* **deps:** update plugin com.gradle.develocity to v4.6.2 ([#9](https://github.com/DanySK/noncrypto-hash-kt/issues/9)) ([f97c69b](https://github.com/DanySK/noncrypto-hash-kt/commit/f97c69b6ff21d467d351564abc52e7e49787351e))
+* **deps:** update plugin multijvmtesting to v4.5.15 ([#11](https://github.com/DanySK/noncrypto-hash-kt/issues/11)) ([ac73863](https://github.com/DanySK/noncrypto-hash-kt/commit/ac7386378f60cedfb36c0850753800d37e5ff340))
+* **deps:** update plugin publishoncentral to v9.3.4 ([#4](https://github.com/DanySK/noncrypto-hash-kt/issues/4)) ([1697e32](https://github.com/DanySK/noncrypto-hash-kt/commit/1697e3201efc8022ecf60e4d8ba8f1ee45e24f3e))
+* **deps:** update plugin publishoncentral to v9.3.5 ([#12](https://github.com/DanySK/noncrypto-hash-kt/issues/12)) ([db90ec0](https://github.com/DanySK/noncrypto-hash-kt/commit/db90ec0bb788ac0e4629eb15f12eb062212cd90a))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#8](https://github.com/DanySK/noncrypto-hash-kt/issues/8)) ([05eb8ee](https://github.com/DanySK/noncrypto-hash-kt/commit/05eb8ee72b68fdde2fd44c7eb47909aaa4b7bc04))
+* disable non-dry deployments on Central ([ac72cc3](https://github.com/DanySK/noncrypto-hash-kt/commit/ac72cc3caf2fe253ab17b3da488fdbc674c73afd))
+
 ## [1.2.1](https://github.com/DanySK/noncrypto-hash-kt/compare/1.2.0...1.2.1) (2026-11-18)
 
 ### Documentation
