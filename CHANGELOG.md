@@ -1,3 +1,9 @@
+## [1.3.1](https://github.com/DanySK/noncrypto-hash-kt/compare/1.3.0...1.3.1) (2026-12-09)
+
+### Bug Fixes
+
+* **apple:** target also iOS x64 ([c9428ca](https://github.com/DanySK/noncrypto-hash-kt/commit/c9428ca2bbf862adc8309c899a61147da056d807))
+
 ## [1.3.0](https://github.com/DanySK/noncrypto-hash-kt/compare/1.2.1...1.3.0) (2026-12-09)
 
 ### Dependency updates
