@@ -86,6 +86,7 @@ kotlin {
      */
     macosArm64(nativeSetup)
     iosArm64(nativeSetup)
+    iosX64(nativeSetup)
     iosSimulatorArm64(nativeSetup)
     tvosArm64(nativeSetup)
     tvosSimulatorArm64(nativeSetup)
