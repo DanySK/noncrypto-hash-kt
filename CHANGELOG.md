@@ -1,3 +1,9 @@
+## [1.3.2](https://github.com/DanySK/noncrypto-hash-kt/compare/1.3.1...1.3.2) (2026-12-10)
+
+### Documentation
+
+* **deps:** update plugin dokka to v2.3.1 ([#10](https://github.com/DanySK/noncrypto-hash-kt/issues/10)) ([0cb7473](https://github.com/DanySK/noncrypto-hash-kt/commit/0cb7473825248fccdbb74f1e3640c2a2661c419c))
+
 ## [1.3.1](https://github.com/DanySK/noncrypto-hash-kt/compare/1.3.0...1.3.1) (2026-12-09)
 
 ### Bug Fixes
